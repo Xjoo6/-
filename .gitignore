@@ -1,0 +1,10 @@
+backend/.env
+backend/__pycache__/
+backend/**/__pycache__/
+backend/uploads/*
+!backend/uploads/schedules/
+!backend/uploads/inspection/
+frontend/node_modules/
+frontend/dist/
+*.pyc
+.venv/

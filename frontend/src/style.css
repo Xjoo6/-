@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #1f2937;
+  background: #f5f7fb;
+  font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.el-main {
+  min-width: 0;
+}
+
+.page {
+  padding: 18px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.toolbar-left,
+.toolbar-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  overflow-x: auto;
+}
+
+.muted {
+  color: #6b7280;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 760px) {
+  body {
+    min-width: 0;
+  }
+
+  .el-main {
+    padding: 12px !important;
+  }
+
+  .page {
+    padding: 0;
+  }
+
+  .toolbar {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .toolbar-left,
+  .toolbar-right {
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .toolbar-left > *,
+  .toolbar-right > *,
+  .toolbar-left .el-input,
+  .toolbar-right .el-input,
+  .toolbar-left .el-select,
+  .toolbar-right .el-select {
+    width: 100% !important;
+  }
+
+  .panel {
+    padding: 12px;
+    border-radius: 8px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .el-dialog {
+    --el-dialog-width: 94vw !important;
+    margin-top: 5vh !important;
+  }
+
+  .el-dialog__body {
+    max-height: 72vh;
+    overflow: auto;
+  }
+
+  .el-message-box {
+    width: 92vw !important;
+  }
+
+  .el-pagination {
+    width: 100%;
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+
+  .el-table {
+    font-size: 13px;
+  }
+
+  .el-table__cell {
+    padding: 8px 0 !important;
+  }
+
+  .el-button + .el-button {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .el-main {
+    padding: 10px !important;
+  }
+
+  .panel {
+    padding: 10px;
+  }
+
+  .el-button {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
